@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  --clinic-primary: #0f3d34;
+  --clinic-primary-hover: #0a2b24;
+  --clinic-primary-soft: #eef5f3;
+  --clinic-dark-bar: #0b2520;
+  --clinic-accent: #16a34a;
+  --clinic-accent-hover: #15803d;
+  --clinic-surface: #f8f9f7;
+  --clinic-surface-alt: #f1f4f2;
+  --clinic-ink: #111c18;
+  --clinic-muted: #52635d;
+}
+
+[data-theme="navy"] {
+  --clinic-primary: #0f2942;
+  --clinic-primary-hover: #091b2d;
+  --clinic-primary-soft: #eef3f8;
+  --clinic-dark-bar: #091b2d;
+  --clinic-accent: #0284c7;
+  --clinic-accent-hover: #0369a1;
+}
+
+[data-theme="slate"] {
+  --clinic-primary: #1e293b;
+  --clinic-primary-hover: #0f172a;
+  --clinic-primary-soft: #f1f5f9;
+  --clinic-dark-bar: #0f172a;
+  --clinic-accent: #b45309;
+  --clinic-accent-hover: #92400e;
+}
+
+[data-theme="teal"] {
+  --clinic-primary: #115e59;
+  --clinic-primary-hover: #0d4a46;
+  --clinic-primary-soft: #f0fdfa;
+  --clinic-dark-bar: #0d4a46;
+  --clinic-accent: #0d9488;
+  --clinic-accent-hover: #0f766e;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--clinic-surface);
+    color: var(--clinic-ink);
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+}

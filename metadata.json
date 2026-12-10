@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Vida & Sonrisa — Panamá",
+  "description": "Plataforma web interactiva para clínicas dentales y médicas en Panamá con catálogo de servicios en USD, reserva de citas por WhatsApp y personalizador para clientes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
